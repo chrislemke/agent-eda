@@ -58,7 +58,7 @@ dev = [
     { name = "uv-build" },
 ]
 mcp = [
-    { name = "agent-eda", marker = "extra == 'extra-9-agent-eda-mcp' or extra != 'group-9-agent-eda-core' or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "agent-eda", marker = "extra == 'extra-9-agent-eda-mcp' or extra != 'group-9-agent-eda-core' or extra == 'group-9-agent-eda-mcp'" },
     { name = "agent-eda", extra = ["mcp"], marker = "extra == 'extra-9-agent-eda-mcp' or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
 ]
 
@@ -110,7 +110,7 @@ version = "4.15.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "idna" },
-    { name = "typing-extensions", marker = "python_full_version < '3.15' or (extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a9/d2/f4d173e22df740bc37b1db102b386ba719b66e95b0f0d751f556b387e6d2/anyio-4.15.1.tar.gz", hash = "sha256:9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94", size = 276966, upload-time = "2026-09-05T10:42:39.44Z" }
 wheels = [
@@ -429,11 +429,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "4.2.1"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d5/98/771d8ca889f220d7d7e352addf500666368f0fd081c6080a83767580c6e4/filelock-4.2.1.tar.gz", hash = "sha256:c4c937ccac2a813cee448e662a56366cfb374c0f8702e75f295c412cc1c5d5a3", size = 650997, upload-time = "2026-10-17T16:48:14.435Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl", hash = "sha256:7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44", size = 162455, upload-time = "2026-10-17T16:48:12.937Z" },
+    { url = "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
@@ -592,13 +592,13 @@ name = "ipython"
 version = "9.17.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "ipython-pygments-lexers" },
     { name = "jedi" },
     { name = "matplotlib-inline" },
-    { name = "pexpect", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32') or (sys_platform == 'emscripten' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'emscripten' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp') or (sys_platform == 'win32' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'win32' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "pexpect", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "prompt-toolkit" },
-    { name = "psutil", marker = "(sys_platform != 'cygwin' and sys_platform != 'emscripten') or (sys_platform == 'cygwin' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'cygwin' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp') or (sys_platform == 'emscripten' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'emscripten' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "psutil", marker = "sys_platform != 'cygwin' and sys_platform != 'emscripten'" },
     { name = "pygments" },
     { name = "stack-data" },
     { name = "traitlets" },
@@ -840,7 +840,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "python-dateutil" },
-    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32' or (extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e2/17/d7b106e05bfa642e8694451e7d3d759c6a241c5386a5d962e4f66c047e06/pandas-3.0.6.tar.gz", hash = "sha256:66b07ef7315a31bfe1089cd3d71a7de781c9dca986762d0b4fe7c0ef17465d10", size = 4667686, upload-time = "2026-09-17T23:23:18.345Z" }
 wheels = [
@@ -909,7 +909,7 @@ name = "pexpect"
 version = "4.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "ptyprocess", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32') or (sys_platform == 'emscripten' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'emscripten' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp') or (sys_platform == 'win32' and extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (sys_platform == 'win32' and extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "ptyprocess" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/42/92/cc564bf6381ff43ce1f4d06852fc19a2f11d180f23dc32d9588bee2f149d/pexpect-4.9.0.tar.gz", hash = "sha256:ee7d41123f3c9911050ea2c2dac107568dc43b2d3b0c7557a33212c398ead30f", size = 166450, upload-time = "2023-11-25T09:07:26.339Z" }
 wheels = [
@@ -1244,7 +1244,7 @@ name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -1374,7 +1374,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "rpds-py" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-9-agent-eda-mcp' and extra == 'group-9-agent-eda-core') or (extra == 'group-9-agent-eda-core' and extra == 'group-9-agent-eda-mcp')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/22/f5/df4e9027acead3ecc63e50fe1e36aca1523e1719559c499951bb4b53188f/referencing-0.37.0.tar.gz", hash = "sha256:44aefc3142c5b842538163acb373e24cce6632bd54bdb01b21ad5863489f50d8", size = 78036, upload-time = "2025-10-13T15:30:48.871Z" }
 wheels = [
